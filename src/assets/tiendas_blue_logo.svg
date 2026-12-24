@@ -1,0 +1,14 @@
+<svg width="220" height="56" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g fill="url(#blue-gradient)">
+    <path d="M21.2 3.5h17.2L25.8 22.2H8.6L21.2 3.5Z"/>
+    <path d="m21.9 24  -4.9 7.3h18L47.6 12.6H34.3L26.6 24h-4.7Z"/>
+  </g>
+  <text x="58" y="25" fill="url(#blue-gradient)" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.5">tiendas</text>
+  <text x="58" y="46" fill="url(#blue-gradient)" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.5">blue</text>
+  <defs>
+    <linearGradient id="blue-gradient" x1="0" y1="0" x2="220" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#147AFF"/>
+      <stop offset="1" stop-color="#5044E5"/>
+    </linearGradient>
+  </defs>
+</svg>
